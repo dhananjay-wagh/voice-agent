@@ -51,7 +51,7 @@ Fresh start on 14 December 2026. Each row shows the current state. A stage is co
 
 | ID | Task | Acceptance check | Status | Evidence |
 | --- | --- | --- | --- | --- |
-| D0 | Build an offline audio test | A local command replays synthetic audio in order and exits cleanly without keys. | TODO | — |
+| D0 | Build an offline audio test | A local command replays synthetic audio in order and exits cleanly without keys. | DONE | 2026-12-14 · Mock PCM replay exited cleanly. 4/4 offline tests, Ruff lint and format, strict mypy and Bandit passed. No live providers tested. |
 | D1 | Connect the LiveKit worker | Receive microphone frames and return a test tone. Release the room on disconnect. | TODO | — |
 | D2 | Detect speech and transcribe | Silero detects turns. The Deepgram STT adapter emits partial and final text in order. | TODO | — |
 | D3 | Generate a reply | Gemini Flash streams a reply and understands a follow-up in the same session. | TODO | — |
